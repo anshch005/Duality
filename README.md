@@ -61,28 +61,28 @@ Can you coordinate both characters and make it through every level?
 ## 📸 Screenshots
 
 ### Main Menu
-![Main Menu](Screenshots/MainMenu.png)
+![Main Menu](Screenshots/Main_Start.png)
 
 ### Level 1
-![Level 1](Screenshots/Level1.png)
+![Level 1](Screenshots/Level_1.png)
 
 ### Level 2
-![Level 2](Screenshots/Level2.png)
+![Level 2](Screenshots/Level_2.png)
 
 ### Level 3
-![Level 3](Screenshots/Level3.png)
+![Level 3](Screenshots/Level_3.png)
 
 ### Level 4
-![Level 4](Screenshots/Level4.png)
+![Level 4](Screenshots/Level_4.png)
 
 ### Level 5
-![Level 5](Screenshots/Level5.png)
+![Level 5](Screenshots/Level_5.png)
 
 ### Options Menu
 ![Options](Screenshots/Options.png)
 
 ### Victory Screen
-![Victory Screen](Screenshots/Win.png)
+![Victory Screen](Screenshots/End.png)
 
 ## 🛠️ Built With
 
