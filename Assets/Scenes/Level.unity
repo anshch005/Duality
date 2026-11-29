@@ -1201,7 +1201,7 @@ MonoBehaviour:
   animator: {fileID: 298873665}
   jumpSFX: {fileID: 8300000, guid: 11328f4d85d3e264ea6c75a5e79e9d36, type: 3}
   walkSFX: {fileID: 8300000, guid: 993cf11862c5d7946a1e52b23c5b3929, type: 3}
-  deathSFX: {fileID: 8300000, guid: bd8857660a16ba549b8cc522d93d9117, type: 3}
+  deathSFX: {fileID: 8300000, guid: 832aa39d4fbe053428a67083bb091a1a, type: 3}
   walkStepInterval: 0.35
 --- !u!114 &298873667
 MonoBehaviour:
@@ -4086,7 +4086,7 @@ MonoBehaviour:
   animator: {fileID: 1302520283}
   jumpSFX: {fileID: 8300000, guid: 11328f4d85d3e264ea6c75a5e79e9d36, type: 3}
   walkSFX: {fileID: 8300000, guid: 993cf11862c5d7946a1e52b23c5b3929, type: 3}
-  deathSFX: {fileID: 8300000, guid: bd8857660a16ba549b8cc522d93d9117, type: 3}
+  deathSFX: {fileID: 8300000, guid: 558f9f56f603a954b8d45e17e89341d9, type: 3}
   walkStepInterval: 0.35
 --- !u!114 &1302520285
 MonoBehaviour:
@@ -4691,7 +4691,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 860ee6431b57bea49bfdc7cb5c7ce5e1, type: 3}
+  m_Resource: {fileID: 8300000, guid: 10428d309fab0344a9aaf96ff753c553, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1

@@ -10962,7 +10962,7 @@ MonoBehaviour:
   animator: {fileID: 4727629564470808956}
   jumpSFX: {fileID: 8300000, guid: 11328f4d85d3e264ea6c75a5e79e9d36, type: 3}
   walkSFX: {fileID: 8300000, guid: 993cf11862c5d7946a1e52b23c5b3929, type: 3}
-  deathSFX: {fileID: 8300000, guid: bd8857660a16ba549b8cc522d93d9117, type: 3}
+  deathSFX: {fileID: 8300000, guid: 558f9f56f603a954b8d45e17e89341d9, type: 3}
   walkStepInterval: 0.1
 --- !u!95 &4727629564470808956
 Animator:
@@ -11055,7 +11055,7 @@ MonoBehaviour:
   animator: {fileID: 5314111547288024027}
   jumpSFX: {fileID: 8300000, guid: 11328f4d85d3e264ea6c75a5e79e9d36, type: 3}
   walkSFX: {fileID: 8300000, guid: 993cf11862c5d7946a1e52b23c5b3929, type: 3}
-  deathSFX: {fileID: 8300000, guid: bd8857660a16ba549b8cc522d93d9117, type: 3}
+  deathSFX: {fileID: 8300000, guid: 2b6e306f144fd2047ad36490140f8b85, type: 3}
   walkStepInterval: 0.1
 --- !u!95 &5314111547288024027
 Animator:
