@@ -6762,6 +6762,30 @@ MonoBehaviour:
       m_Groups: 
       m_Action: Move Input
       m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: f1f6d9d8-13a3-4d8c-acea-8c5d38bf1016
+      m_Path: 1DAxis
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move Input
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: aab7bd2b-809d-44a9-9202-9287e8cc2916
+      m_Path: <Keyboard>/a
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move Input
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 10b01d5c-1ead-48da-af33-c2bf7b904a05
+      m_Path: <Keyboard>/d
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move Input
+      m_Flags: 8
     m_Flags: 0
   jumpInputAction:
     m_Name: Jump Input
@@ -6774,6 +6798,14 @@ MonoBehaviour:
     - m_Name: 
       m_Id: 745d6da9-a475-4525-96cb-5a18a13abaf4
       m_Path: <Gamepad>/leftShoulder
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Jump Input
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 5aaac51d-4815-4ffd-98c5-d85c9b29d696
+      m_Path: <Keyboard>/w
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -6855,6 +6887,30 @@ MonoBehaviour:
       m_Groups: 
       m_Action: Move Input
       m_Flags: 8
+    - m_Name: 1D Axis
+      m_Id: 084f4aee-be2b-445b-b32d-373e11c242fe
+      m_Path: 1DAxis
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move Input
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 0e689103-7fab-4490-91b8-047cc443f348
+      m_Path: <Keyboard>/leftArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move Input
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 9ec13ca0-5c20-4f7f-8a9b-e6168cf5e02d
+      m_Path: <Keyboard>/rightArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move Input
+      m_Flags: 8
     m_Flags: 0
   jumpInputAction:
     m_Name: Jump Input
@@ -6867,6 +6923,14 @@ MonoBehaviour:
     - m_Name: 
       m_Id: 745d6da9-a475-4525-96cb-5a18a13abaf4
       m_Path: <Gamepad>/rightShoulder
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Jump Input
+      m_Flags: 0
+    - m_Name: 
+      m_Id: c2acc304-0b7f-4bbc-b11d-72d98cb66da2
+      m_Path: <Keyboard>/upArrow
       m_Interactions: 
       m_Processors: 
       m_Groups: 
