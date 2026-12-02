@@ -110,7 +110,7 @@ Full credit belongs to the respective asset creators. Please refer to the origin
 
 Ready to take control of both characters?
 
-Here's the link to download and play **[DUALITY](https://anshch05.itch.io/duality)** on itch.io!
+Here's the link to play **[DUALITY](https://anshch05.itch.io/duality)** on itch.io!
 
 I hope you enjoy playing the game. Feel free to leave your feedback on the itch.io page. Your thoughts and suggestions are always appreciated!
 
